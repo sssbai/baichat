@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/logo.png</file>
+        <file>resources/logo.jpg</file>
+        <file>style/stylesheet.qss</file>
+    </qresource>
+</RCC>
